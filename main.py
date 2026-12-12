@@ -232,36 +232,7 @@ async def api_answer(request: Request,
         if os.path.exists(local_path):
             os.remove(local_path)
             logger.info(f"Deleted local file: {local_path}")
-    
-@app.post("/api/eval")
-async def api_chats(request: Request, data:evalData ):
-    try:
-        prompt_template = RAG_PROMPT_TEMPLATE.format(
-            previous_conversation="None",
-            document_context=data.context,
-            question=data.question
-        )
 
-        result= request.app.state.agent.invoke({
-            "messages":[
-                {"role":"user", "content":prompt_template}
-            ]
-        }) 
-        answer = result['messages'][-1].content
-
-        return {
-                "answer": answer,
-            }
-    
-    except Exception as e:
-        logger.exception("Error while processing request")
-        return {
-            "question": data.question,
-            "answer": None,
-            "error": str(e),
-            "traceback": traceback.format_exc(),
-        }
-    
 @app.post("/api/chat")
 async def api_chats(request: Request, data:chatData ):
     try:
@@ -270,6 +241,7 @@ async def api_chats(request: Request, data:chatData ):
         similarity_arr = request.app.state.store.search(
             session_id=data.session_id,
             query=data.question, 
+            agent=request.app.state.agent
         )
         combined_text="\n\n".join(similarity_arr)
 
@@ -306,6 +278,35 @@ async def api_chats(request: Request, data:chatData ):
                 "question": data.question,
                 "answer": answer,
             }
+    except Exception as e:
+        logger.exception("Error while processing request")
+        return {
+            "question": data.question,
+            "answer": None,
+            "error": str(e),
+            "traceback": traceback.format_exc(),
+        }
+    
+@app.post("/api/eval")
+async def api_chats(request: Request, data:evalData ):
+    try:
+        prompt_template = RAG_PROMPT_TEMPLATE.format(
+            previous_conversation="None",
+            document_context=data.context,
+            question=data.question
+        )
+
+        result= request.app.state.agent.invoke({
+            "messages":[
+                {"role":"user", "content":prompt_template}
+            ]
+        }) 
+        answer = result['messages'][-1].content
+
+        return {
+                "answer": answer,
+            }
+    
     except Exception as e:
         logger.exception("Error while processing request")
         return {

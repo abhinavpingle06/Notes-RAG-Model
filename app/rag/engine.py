@@ -1,4 +1,4 @@
-from app.core.config import CHUNK_SIZE, CHUNK_OVERLAP, EMBEDDING_MODEL_NAME, TOP_K
+from app.core.config import CHUNK_SIZE, CHUNK_OVERLAP, EMBEDDING_MODEL_NAME
 from app.rag.loader import PDFLoader
 from app.rag.chunker import LangchainTextChunker
 from app.rag.embeddings import EmbeddingModel
@@ -71,7 +71,7 @@ class RAGEngine:
         logger.info("Inside generating answer")
         
         logger.info("Initialize Vector Search...")
-        contexts= self.store.search(session_id=self.session_id ,query=question)
+        contexts= self.store.search(session_id=self.session_id ,query=question,)
         logger.info("Vector search completed...")
         combined_text="\n\n".join(contexts)
 

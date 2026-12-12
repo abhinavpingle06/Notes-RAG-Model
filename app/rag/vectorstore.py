@@ -1,8 +1,9 @@
-
 import logging
 import time
 from dotenv import load_dotenv
 from pathlib import Path
+from pydantic import BaseModel
+from typing import Literal
 
 BASE_DIR = Path(__file__).resolve().parents[2]
 ENV_PATH = BASE_DIR / ".env"
@@ -15,13 +16,21 @@ from langchain_qdrant import QdrantVectorStore
 from app.core.config import (
     QDRANT_URL,
     QDRANT_COLLECTION,
-    TOP_K,
     VECTOR_TTL,
     QDRANT_API_KEY,
 )
+from app.rag.rereanker import Reeranker
 
 logger = logging.getLogger(__name__)
 
+class Query_classifier(BaseModel):
+    category : Literal[
+        "defination",
+        "list",
+        "explain",
+        "difference",
+        "code"
+    ]
 
 class VectorStore:
 
@@ -99,7 +108,7 @@ class VectorStore:
             session_id
         )
 
-    def search(self, session_id, query):
+    def search(self, session_id, query, agent):
 
         current_time = int(time.time())
 
@@ -120,14 +129,34 @@ class VectorStore:
             ]
         )
 
-        docs = self.store.similarity_search(
+        docs = self.store.similarity_search_with_score(
             query=query,
-            k=TOP_K,
+            k=7,
             filter=search_filter
         )
+        docs = [ doc for doc, score in docs if score >= 0.67 ]
+
+        struct_llm = agent.with_structured_output(Query_classifier)
+        decide_category = struct_llm.invoke(query)
+        match decide_category.category:
+            case "defination":
+                k=2
+            case "list":
+                k=2
+            case "explain":
+                k=5
+            case "difference":
+                k=2
+            case "code":
+                k=4
+            case _ :
+                k=3
+
+
+        reranked = Reeranker(query,docs,k)
 
         return [
-            doc.page_content for doc in docs
+            item["document"].page_content for item in reranked.ranked_chunks
         ]
 
     def cleanup_expired(self):

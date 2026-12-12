@@ -25,9 +25,6 @@ REDIS_URL = os.getenv("REDIS_URL")
 REDIS_HOST = os.getenv("REDIS_HOST")
 REDIS_PORT = os.getenv("REDIS_PORT")
 
-# Top similar embeddins
-TOP_K=os.getenv("TOP_K","3")
-
 # QDRANT
 QDRANT_URL = os.getenv(
     "QDRANT_URL",
