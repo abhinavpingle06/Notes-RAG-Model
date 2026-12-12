@@ -9,7 +9,7 @@
         "embedding_id": "01f6fcf8-3239-4ce7-b323-82e5c9f033d5",
         "chunk_id": "Unit_5_ADT_0",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       }
     ]
   },
@@ -17,19 +17,25 @@
     "question": "Explain the three major functions of ETL",
     "answer": "ETL consists of three major functions: \n1. Extract \nCollect data from source systems. \n2. Transform \nClean, validate, integrate and convert the extracted data. \n3. Load",
     "file_name": "Unit_5_ADT",
-    "type": "list",
+    "type": "explain",
     "required_chunks": [
-      {
-        "embedding_id": "01f6fcf8-3239-4ce7-b323-82e5c9f033d5",
-        "chunk_id": "Unit_5_ADT_0",
-        "source_file": "Unit_5_ADT.pdf",
-        "relevant": "1"
-      },
       {
         "embedding_id": "91729efc-af16-4811-8f60-87faf8f7f52c",
         "chunk_id": "Unit_5_ADT_2",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
+      },
+      {
+        "embedding_id": "d34d7862-47f5-4ba0-abb8-6a351203bd74",
+        "chunk_id": "Unit_5_ADT_1",
+        "source_file": "Unit_5_ADT.pdf",
+        "relevant": "3"
+      },
+      {
+        "embedding_id": "01f6fcf8-3239-4ce7-b323-82e5c9f033d5",
+        "chunk_id": "Unit_5_ADT_0",
+        "source_file": "Unit_5_ADT.pdf",
+        "relevant": "4"
       }
     ]
   },
@@ -43,12 +49,12 @@
         "embedding_id": "f5197812-bcbf-4f81-890e-f27dfbb2692e",
         "chunk_id": "Unit_5_ADT_3",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       }
     ]
   },
   {
-    "question": "What are the all sources of data for ETL",
+    "question": "What are the sources of data for ETL system may extract data from",
     "answer": "Relational Databases,  NoSQL Databases, Flat Files, Web APIs,  Enterprise Applications ,  Cloud Sources.",
     "file_name": "Unit_5_ADT",
     "type": "list",
@@ -63,13 +69,13 @@
         "embedding_id": "709f213f-e852-44a6-8d8a-7779dd7681dd",
         "chunk_id": "Unit_5_ADT_4",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       },
       {
         "embedding_id": "98ac7cf0-4035-4de6-824a-1d956c26a314",
         "chunk_id": "Unit_5_ADT_5",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       }
     ]
   },
@@ -83,7 +89,7 @@
         "embedding_id": "888b52e7-49c5-49d9-bf2c-b6c2bcd298f0",
         "chunk_id": "Unit_5_ADT_8",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       }
     ]
   },
@@ -97,19 +103,19 @@
         "embedding_id": "888b52e7-49c5-49d9-bf2c-b6c2bcd298f0",
         "chunk_id": "Unit_5_ADT_8",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "3"
       },
       {
         "embedding_id": "4fe69cd9-1b59-40ba-8073-20f5d73988e2",
         "chunk_id": "Unit_5_ADT_9",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       },
       {
         "embedding_id": "8f730921-4dd8-434e-a5bc-6c2348e220e9",
         "chunk_id": "Unit_5_ADT_10",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       }
     ]
   },
@@ -123,7 +129,7 @@
         "embedding_id": "12262171-9cb0-44b9-9ddb-50eae4aed948",
         "chunk_id": "Unit_5_ADT_16",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       }
     ]
   },
@@ -137,19 +143,19 @@
         "embedding_id": "808781dc-b6e9-47de-aadc-72faf705bca0",
         "chunk_id": "Unit_5_ADT_17",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       },
       {
         "embedding_id": "886980c4-459f-46fe-a945-b56b22b6164f",
         "chunk_id": "Unit_5_ADT_18",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "3"
       },
       {
-        "embedding_id": "68220a3a-cc1c-4d85-991b-e4a425711533",
-        "chunk_id": "Unit_5_ADT_19",
+        "embedding_id": "c381ac8d-3f3c-4dce-9e8c-d51e2e816c36",
+        "chunk_id": "Unit_5_ADT_47",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       }
     ]
   },
@@ -163,13 +169,13 @@
         "embedding_id": "4cf720be-02a6-485f-9c9c-1f4b5ed6424d",
         "chunk_id": "Unit_5_ADT_24",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       },
       {
         "embedding_id": "597be715-e592-4343-85a6-a72d2c1fce14",
         "chunk_id": "Unit_5_ADT_25",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "1"
+        "relevant": "3"
       }
     ]
   },
@@ -183,7 +189,7 @@
         "embedding_id": "597be715-e592-4343-85a6-a72d2c1fce14",
         "chunk_id": "Unit_5_ADT_25",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       }
     ]
   },
@@ -197,39 +203,51 @@
         "embedding_id": "597be715-e592-4343-85a6-a72d2c1fce14",
         "chunk_id": "Unit_5_ADT_25",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "1"
+        "relevant": "3"
       },
       {
         "embedding_id": "9a912748-ada4-485c-a45b-1981341f5b79",
         "chunk_id": "Unit_5_ADT_26",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       },
       {
         "embedding_id": "f0e77fa2-dbb6-486e-9fb2-80cc00e90834",
         "chunk_id": "Unit_5_ADT_27",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       },
       {
         "embedding_id": "403a12d6-6c6b-4bb6-9b4f-fcd45ed4b661",
         "chunk_id": "Unit_5_ADT_28",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
+      },
+      {
+        "embedding_id": "45e9a35e-05a1-45cb-8cd0-145aae3c7f58",
+        "chunk_id": "Unit_5_ADT_44",
+        "source_file": "Unit_5_ADT.pdf",
+        "relevant": "3"
       }
     ]
   },
   {
-    "question": "List all the Major ETL tools",
+    "question": "List all the Major ETL tools and there comparisons",
     "answer": "Informatica, Talend, SSIS, Apache NiFi, Apache Airflow , AWS Glue, zure Data Factory",
     "file_name": "Unit_5_ADT",
     "type": "list",
     "required_chunks": [
       {
+        "embedding_id": "b08b56f1-1f04-4049-8e76-8315a376a462",
+        "chunk_id": "Unit_5_ADT_35",
+        "source_file": "Unit_5_ADT.pdf",
+        "relevant": "3"
+      },
+      {
         "embedding_id": "6799cce6-8610-4d4f-ba3e-118583488115",
         "chunk_id": "Unit_5_ADT_39",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "3"
       },
       {
         "embedding_id": "9f9b29fa-3591-4b02-9a4c-4aa0e57c2eab",
@@ -249,7 +267,7 @@
         "embedding_id": "e0408289-3eea-4656-a6a4-e21e9e7a8b78",
         "chunk_id": "Unit_5_ADT_43",
         "source_file": "Unit_5_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       }
     ]
   },
@@ -263,7 +281,7 @@
         "embedding_id": "e2fe118f-2ef0-4ce8-bb13-188e27892e1f",
         "chunk_id": "Unit 3_ADT_0",
         "source_file": "Unit 3_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       }
     ]
   },
@@ -277,7 +295,7 @@
         "embedding_id": "ef47e8a1-f2a9-4159-bf95-9df9ad82d408",
         "chunk_id": "Unit 3_ADT_1",
         "source_file": "Unit 3_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       }
     ]
   },
@@ -291,18 +309,18 @@
         "embedding_id": "0b9e5a70-4123-48b5-9244-f671c073d205",
         "chunk_id": "Unit 3_ADT_7",
         "source_file": "Unit 3_ADT.pdf",
-        "relevant": "1"
+        "relevant": "3"
       },
       {
         "embedding_id": "487357aa-dc37-4a40-99ea-ab7cfa0af5af",
         "chunk_id": "Unit 3_ADT_8",
         "source_file": "Unit 3_ADT.pdf",
-        "relevant": "2"
+        "relevant": "4"
       }
     ]
   },
   {
-    "question": "Explain the types  of Distributed Databases",
+    "question": "Explain the types of Distributed Databases - Homogeneous and Heterogeneous",
     "answer": "1. Homogeneous Distributed Database, 2. Heterogeneous Distributed Database",
     "file_name": "UNIT_3_ADT",
     "type": "explain",
@@ -310,17 +328,19 @@
       {
         "embedding_id": "52f2bed6-38d0-44c0-9a75-1ba59c8b7287",
         "chunk_id": "Unit 3_ADT_13",
-        "source_file": "Unit 3_ADT.pdf"
+        "source_file": "Unit 3_ADT.pdf",
+        "relevant": "4"
       },
       {
         "embedding_id": "2bf23155-8f16-44dd-952b-d24e2ce44504",
         "chunk_id": "Unit 3_ADT_14",
-        "source_file": "Unit 3_ADT.pdf"
+        "source_file": "Unit 3_ADT.pdf",
+        "relevant": "3"
       }
     ]
   },
   {
-    "question": "What is fragmentation? With Example",
+    "question": "What is fragmentation With Example of fragmentation",
     "answer": "Fragmentation is the process of dividing a relation (table) into smaller logical parts called \nfragments, which can be stored at different locations/sites in a distributed database",
     "file_name": "UNIT_3_ADT",
     "type": "defination",
@@ -328,12 +348,14 @@
       {
         "embedding_id": "e8e46ac2-da53-4255-9332-48eea83c512a",
         "chunk_id": "Unit 3_ADT_15",
-        "source_file": "Unit 3_ADT.pdf"
+        "source_file": "Unit 3_ADT.pdf",
+        "relevant": "2"
       },
       {
         "embedding_id": "2bcceb85-c0be-42d8-88b3-3b3bfb36f398",
         "chunk_id": "Unit 3_ADT_16",
-        "source_file": "Unit 3_ADT.pdf"
+        "source_file": "Unit 3_ADT.pdf",
+        "relevant": "4"
       }
     ]
   },
@@ -346,12 +368,14 @@
       {
         "embedding_id": "2bcceb85-c0be-42d8-88b3-3b3bfb36f398",
         "chunk_id": "Unit 3_ADT_16",
-        "source_file": "Unit 3_ADT.pdf"
+        "source_file": "Unit 3_ADT.pdf",
+        "relevant": "3"
       },
       {
         "embedding_id": "a8c56a29-ced9-4434-9f7f-52f61168c043",
         "chunk_id": "Unit 3_ADT_17",
-        "source_file": "Unit 3_ADT.pdf"
+        "source_file": "Unit 3_ADT.pdf",
+        "relevant": "4"
       }
     ]
   },
@@ -364,17 +388,20 @@
       {
         "embedding_id": "a8c56a29-ced9-4434-9f7f-52f61168c043",
         "chunk_id": "Unit 3_ADT_17",
-        "source_file": "Unit 3_ADT.pdf"
+        "source_file": "Unit 3_ADT.pdf",
+        "relevant": "1"
       },
       {
         "embedding_id": "51f9bad1-cdb9-4c87-a7a3-eaf471937b44",
         "chunk_id": "Unit 3_ADT_22",
-        "source_file": "Unit 3_ADT.pdf"
+        "source_file": "Unit 3_ADT.pdf",
+        "relevant": "1"
       },
       {
         "embedding_id": "18dc5772-8a25-44af-8be4-1af6834be054",
         "chunk_id": "Unit 3_ADT_23",
-        "source_file": "Unit 3_ADT.pdf"
+        "source_file": "Unit 3_ADT.pdf",
+        "relevant": "4"
       }
     ]
   },
@@ -387,12 +414,20 @@
       {
         "embedding_id": "494e8821-797d-45e0-9c46-e25cfd322234",
         "chunk_id": "Unit 3_ADT_35",
-        "source_file": "Unit 3_ADT.pdf"
+        "source_file": "Unit 3_ADT.pdf",
+        "relevant": "4"
       },
       {
         "embedding_id": "dec306b5-dace-4652-9ed1-1cbb83f076de",
         "chunk_id": "Unit 3_ADT_36",
-        "source_file": "Unit 3_ADT.pdf"
+        "source_file": "Unit 3_ADT.pdf",
+        "relevant": "4"
+      },
+      {
+        "embedding_id": "0b237e33-5125-4a50-8bee-04cd578ab8e3",
+        "chunk_id": "Unit 3_ADT_40",
+        "source_file": "Unit 3_ADT.pdf",
+        "relevant": "4"
       }
     ]
   },
@@ -405,12 +440,14 @@
       {
         "embedding_id": "884fe3fa-dffc-45c8-a95f-d0620b7ee849",
         "chunk_id": "Unit 3_ADT_38",
-        "source_file": "Unit 3_ADT.pdf"
+        "source_file": "Unit 3_ADT.pdf",
+        "relevant": "4"
       },
       {
         "embedding_id": "d7315b54-c9f3-4ce6-aeaf-90074a8994d7",
         "chunk_id": "Unit 3_ADT_39",
-        "source_file": "Unit 3_ADT.pdf"
+        "source_file": "Unit 3_ADT.pdf",
+        "relevant": "4"
       }
     ]
   },
@@ -449,8 +486,8 @@
         "source_file": "Module_4_SE.pdf"
       },
       {
-        "embedding_id": "ffbd43fc-c01e-4d64-b950-affe8b9ef8a9",
-        "chunk_id": "Module_4_SE_9",
+        "embedding_id": "77b558c1-07d2-42de-971f-bda3761417c2",
+        "chunk_id": "Module_4_SE_2",
         "source_file": "Module_4_SE.pdf"
       }
     ]
@@ -534,18 +571,13 @@
     "type": "difference",
     "required_chunks": [
       {
-        "embedding_id": "c854f1a9-c60b-4287-a357-94226d446ccb",
+        "embedding_id": "391c12f3-c2ac-45cf-b779-61eabe8d366b",
         "chunk_id": "Module_4_SE_101",
         "source_file": "Module_4_SE.pdf"
       },
       {
         "embedding_id": "391c12f3-c2ac-45cf-b779-61eabe8d366b",
         "chunk_id": "Module_4_SE_102",
-        "source_file": "Module_4_SE.pdf"
-      },
-      {
-        "embedding_id": "5bbc945f-0d7e-4ca7-8bbb-b77457c9378c",
-        "chunk_id": "Module_4_SE_104",
         "source_file": "Module_4_SE.pdf"
       }
     ]
@@ -611,13 +643,13 @@
     "type": "defination",
     "required_chunks": [
       {
-        "embedding_id": "3da95acc-b9e1-493d-8ec2-4d0fc417d5c7",
-        "chunk_id": "module6_SE_8",
+        "embedding_id": "a0d35efd-0299-4335-b14a-1c991a0a8aab",
+        "chunk_id": "module6_SE_9",
         "source_file": "module6_SE.pdf"
       },
       {
-        "embedding_id": "a0d35efd-0299-4335-b14a-1c991a0a8aab",
-        "chunk_id": "module6_SE_9",
+        "embedding_id": "14bf99d2-1a5b-4ff6-9963-4e81ddf7be22",
+        "chunk_id": "module6_SE_12",
         "source_file": "module6_SE.pdf"
       }
     ]
@@ -730,7 +762,7 @@
     ]
   },
   {
-    "question": "What are Refs in React? Explain their uses.",
+    "question": "What are Refs in React? Explain their uses and write its code",
     "answer": "Refs (references) in React are used to store mutable values across renders without causing a component to re-render. They also allow direct access to DOM elements.\n\nRefs are JavaScript objects containing a property called `.current`.\n\n**Uses of Refs:**\n1. Focusing an input field.\n2. Scrolling to a specific element.\n3. Measuring the size or position of an element.\n4. Controlling media playback, such as playing or pausing a video.\n5. Storing timer or interval IDs.\n\n**Example:**\n```jsx\nimport { useRef } from 'react';\n\nfunction App() {\n  const inputRef = useRef(null);\n\n  return (\n    <>\n      <input ref={inputRef} />\n      <button onClick={() => inputRef.current.focus()}>\n        Focus Input\n      </button>\n    </>\n  );\n}\n```",
     "file_name": "Web_Technology_Module_3",
     "type": "code",
@@ -741,8 +773,8 @@
         "source_file": "NEP_WebTech_Module3.pdf"
       },
       {
-        "embedding_id": "2b9a93f0-fef4-445c-928b-9912a1e78575",
-        "chunk_id": "NEP_WebTech_Module3_1",
+        "embedding_id": "c1924245-9f02-42db-9144-5e6230379d79",
+        "chunk_id": "NEP_WebTech_Module3_4",
         "source_file": "NEP_WebTech_Module3.pdf"
       },
       {
@@ -753,19 +785,24 @@
     ]
   },
   {
-    "question": "What is useEffect in React? Explain its syntax and uses.",
+    "question": "What is useEffect in React? Write its code and uses.",
     "answer": "`useEffect` is a React Hook used to perform side effects in functional components.\n\nSide effects are operations performed after rendering that do not directly affect the current rendering process.\n\n**Uses of useEffect:**\n1. Fetching data from APIs.\n2. Setting up subscriptions.\n3. Manually updating the DOM.\n4. Managing timers and event listeners.\n\n**Syntax:**\n```jsx\nuseEffect(() => {\n  // Side-effect code\n\n  return () => {\n    // Cleanup code\n  };\n}, [dependencies]);\n```\n\nThe `useEffect` function accepts two arguments:\n1. Effect Function: Contains the code to execute.\n2. Dependency Array: Specifies when the effect should run again.",
     "file_name": "Web_Technology_Module_3",
     "type": "code",
     "required_chunks": [
       {
-        "embedding_id": "18c64be2-9d0f-43be-a84d-fabe5d533ffd",
-        "chunk_id": "NEP_WebTech_Module3_5",
+        "embedding_id": "fbb6bc5a-ea25-449b-81ba-d8e14daf64fb",
+        "chunk_id": "NEP_WebTech_Module3_8",
         "source_file": "NEP_WebTech_Module3.pdf"
       },
       {
         "embedding_id": "c971e52c-029d-44d3-a814-f43ea4beea22",
         "chunk_id": "NEP_WebTech_Module3_7",
+        "source_file": "NEP_WebTech_Module3.pdf"
+      },
+      {
+        "embedding_id": "365cc01f-5f0b-42a0-bed9-54f4e16642ac",
+        "chunk_id": "NEP_WebTech_Module3_10",
         "source_file": "NEP_WebTech_Module3.pdf"
       },
       {
@@ -790,28 +827,33 @@
         "embedding_id": "0f367116-ccf2-46cf-9738-0ac362b8fac3",
         "chunk_id": "NEP_WebTech_Module3_11",
         "source_file": "NEP_WebTech_Module3.pdf"
-      },
-      {
-        "embedding_id": "fee26c0b-f3aa-4a90-9321-fd27bb4cbafb",
-        "chunk_id": "NEP_WebTech_Module3_12",
-        "source_file": "NEP_WebTech_Module3.pdf"
       }
     ]
   },
   {
-    "question": "What are React Hooks? Explain the useState Hook with an example.",
+    "question": "What are React Hooks? Explain the types of Hooks with an example.",
     "answer": "Hooks are special functions in React that allow functional components to use state and other React features without writing class components.\n\nHooks help manage state, lifecycle events, and side effects.\n\n**useState Hook:**\n\n`useState` is a React Hook used to add and manage state variables in functional components.\n\nIt returns two values:\n1. Current state value.\n2. Function to update the state.\n\n**Syntax:**\n```jsx\nconst [count, setCount] = useState(0);\n```\n\n**Example:**\n```jsx\nimport { useState } from 'react';\n\nfunction Counter() {\n  const [count, setCount] = useState(0);\n\n  return (\n    <>\n      <p>Count: {count}</p>\n      <button onClick={() => setCount(count + 1)}>\n        Increment\n      </button>\n    </>\n  );\n}\n```\n\nIn this example, clicking the button increases the count by one.",
     "file_name": "Web_Technology_Module_3",
     "type": "code",
     "required_chunks": [
       {
-        "embedding_id": "c1924245-9f02-42db-9144-5e6230379d79",
-        "chunk_id": "NEP_WebTech_Module3_4",
+        "embedding_id": "cf0c685a-f3e1-4f39-b854-67032964449b",
+        "chunk_id": "NEP_WebTech_Module3_15",
         "source_file": "NEP_WebTech_Module3.pdf"
       },
       {
-        "embedding_id": "68fb5750-81a8-4968-99dc-51a5dc214f6b",
-        "chunk_id": "NEP_WebTech_Module3_16",
+        "embedding_id": "c310c3db-1aab-4724-9076-f8f4ab6b0280",
+        "chunk_id": "NEP_WebTech_Module3_36",
+        "source_file": "NEP_WebTech_Module3.pdf"
+      },
+      {
+        "embedding_id": "ca15394d-b899-471c-b6f9-eb79f09390d8",
+        "chunk_id": "NEP_WebTech_Module3_34",
+        "source_file": "NEP_WebTech_Module3.pdf"
+      },
+      {
+        "embedding_id": "7eadb53e-329d-4df4-8c66-2cea73448f28",
+        "chunk_id": "NEP_WebTech_Module3_35",
         "source_file": "NEP_WebTech_Module3.pdf"
       }
     ]
@@ -825,6 +867,11 @@
       {
         "embedding_id": "2d8f8492-323b-4acf-b65b-79721827b098",
         "chunk_id": "NEP_WebTech_Module3_23",
+        "source_file": "NEP_WebTech_Module3.pdf"
+      },
+      {
+        "embedding_id": "fcbb50c5-ebc6-4d7a-818b-852b6bc68404",
+        "chunk_id": "NEP_WebTech_Module3_24",
         "source_file": "NEP_WebTech_Module3.pdf"
       },
       {
@@ -849,21 +896,11 @@
         "embedding_id": "25bfaf39-a1df-42e8-ae2e-1c1cfeac3968",
         "chunk_id": "NEP_WebTech_Module3_27",
         "source_file": "NEP_WebTech_Module3.pdf"
-      },
-      {
-        "embedding_id": "64d7b33b-2774-4981-8d2b-c907a46241c5",
-        "chunk_id": "NEP_WebTech_Module3_28",
-        "source_file": "NEP_WebTech_Module3.pdf"
-      },
-      {
-        "embedding_id": "5fc918e4-2d02-4a51-b3fa-bbb819f29809",
-        "chunk_id": "NEP_WebTech_Module3_29",
-        "source_file": "NEP_WebTech_Module3.pdf"
       }
     ]
   },
   {
-    "question": "Explain the different phases of useEffect in React.",
+    "question": "Explain the different phases of useEffect in React and its code",
     "answer": "The `useEffect` Hook is used to manage operations during different phases of a component's lifecycle.\n\n**1. Mounting Phase:**\n\n- Occurs when the component is first rendered.\n- An effect with an empty dependency array runs after the initial render.\n- It is similar to `componentDidMount`.\n\n```jsx\nuseEffect(() => {\n  console.log(\"Component mounted\");\n}, []);\n```\n\n**2. Updating Phase:**\n\n- Occurs when specified dependencies change.\n- The effect runs again when a dependency value changes.\n- It is similar to `componentDidUpdate`.\n\n```jsx\nuseEffect(() => {\n  console.log(\"Value updated\");\n}, [value]);\n```\n\n**3. Unmounting Phase:**\n\n- Occurs when a component is removed.\n- A cleanup function is used to clear timers or unsubscribe from services.\n- It is similar to `componentWillUnmount`.\n\n```jsx\nuseEffect(() => {\n  return () => {\n    console.log(\"Component unmounted\");\n  };\n}, []);\n```",
     "file_name": "Web_Technology_Module_3",
     "type": "explain",
@@ -886,7 +923,7 @@
     ]
   },
   {
-    "question": "What are Custom Hooks in React? Explain their advantages and rules.",
+    "question": "What are Custom Hooks in React? Explain their advantages and rules and code syntax",
     "answer": "Custom Hooks are reusable functions in React that allow developers to extract and share logic between functional components.\n\nThey help separate application logic from the user interface and make code easier to maintain.\n\n**Advantages of Custom Hooks:**\n1. Reuse logic across multiple components.\n2. Reduce duplicate code.\n3. Keep components focused on UI.\n4. Improve code organization and maintenance.\n\n**Rules of Custom Hooks:**\n1. The name must start with `use`, such as `useFetch` or `useAuth`.\n2. They can call built-in React Hooks like `useState` and `useEffect`.\n3. Each call has its own independent state and effects.\n4. They reuse logic, not the same state between components.\n\n**Example:**\n```jsx\nimport { useState, useEffect } from 'react';\n\nfunction useStudent(studentId) {\n  const [student, setStudent] = useState(null);\n\n  useEffect(() => {\n    if (studentId) {\n      fetch(`https://example.com/${studentId}`)\n        .then(response => response.json())\n        .then(data => setStudent(data));\n    }\n  }, [studentId]);\n\n  return student;\n}\n```\n\nHere, `useStudent` is a custom Hook that fetches student information based on the student ID.",
     "file_name": "Web_Technology_Module_3",
     "type": "code",

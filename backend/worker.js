@@ -108,14 +108,6 @@ const worker = new Worker(
                 );
             }
 
-            await redisConnection.hincrby(
-                `user:${job.data.session_id}`,
-                "processed_pdf",
-                1
-            );
-
-            return responseData;
-
         } catch (error) {
             console.error(`Job ${job.id} failed:`, {
                 message: error.message,

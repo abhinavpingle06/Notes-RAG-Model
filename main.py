@@ -53,6 +53,10 @@ class chatData(BaseModel):
     session_id:str
     question:str
 
+class evalData(BaseModel):
+    question:str
+    context: list[str]
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
 
@@ -62,7 +66,7 @@ async def lifespan(app: FastAPI):
     app.state.embedding_model = embedding_model
 
     llm = ChatGroq(
-        model_name=LLM_MODEL_NAME
+        model_name="openai/gpt-oss-120b"
     )
 
     app.state.agent = create_agent(
@@ -162,7 +166,7 @@ def query(request: Request, question:str= Form(...), pdfs: List[UploadFile] = Fi
         }
 
 @app.post("/api/upload")
-def api_answer(request: Request,
+async def api_answer(request: Request,
         # question:str =Form(...), notes: UploadFile = File(...), session_id: str = Form(...)):
         data: PDFrequest):
     """Return a JSON answer object for the frontend."""
@@ -210,6 +214,9 @@ def api_answer(request: Request,
             "Document successfully processed for session %s",
             data.session_id
         )
+
+        logger.info("Updated the document in redis")
+        await redis_server.hincrby(f"user:{data.session_id}","processed_pdf",1)
   
         return {"msg":"success"}
         
@@ -225,6 +232,35 @@ def api_answer(request: Request,
         if os.path.exists(local_path):
             os.remove(local_path)
             logger.info(f"Deleted local file: {local_path}")
+    
+@app.post("/api/eval")
+async def api_chats(request: Request, data:evalData ):
+    try:
+        prompt_template = RAG_PROMPT_TEMPLATE.format(
+            previous_conversation="None",
+            document_context=data.context,
+            question=data.question
+        )
+
+        result= request.app.state.agent.invoke({
+            "messages":[
+                {"role":"user", "content":prompt_template}
+            ]
+        }) 
+        answer = result['messages'][-1].content
+
+        return {
+                "answer": answer,
+            }
+    
+    except Exception as e:
+        logger.exception("Error while processing request")
+        return {
+            "question": data.question,
+            "answer": None,
+            "error": str(e),
+            "traceback": traceback.format_exc(),
+        }
     
 @app.post("/api/chat")
 async def api_chats(request: Request, data:chatData ):

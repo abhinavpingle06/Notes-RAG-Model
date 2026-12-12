@@ -86,3 +86,4 @@ infra/terraform.tfvars
 *.pdf
 old_embedding_dataset.json
 golden_embeddings.json
+study_questions_answers_with_chunks.json
