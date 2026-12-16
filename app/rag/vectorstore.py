@@ -23,14 +23,7 @@ from app.rag.rereanker import Reeranker
 
 logger = logging.getLogger(__name__)
 
-class Query_classifier(BaseModel):
-    category : Literal[
-        "defination",
-        "list",
-        "explain",
-        "difference",
-        "code"
-    ]
+
 
 class VectorStore:
 
@@ -108,7 +101,7 @@ class VectorStore:
             session_id
         )
 
-    def search(self, session_id, query, agent):
+    def search(self, session_id, query, category):
 
         current_time = int(time.time())
 
@@ -136,9 +129,7 @@ class VectorStore:
         )
         docs = [ doc for doc, score in docs if score >= 0.67 ]
 
-        struct_llm = agent.with_structured_output(Query_classifier)
-        decide_category = struct_llm.invoke(query)
-        match decide_category.category:
+        match category:
             case "defination":
                 k=2
             case "list":
@@ -156,7 +147,7 @@ class VectorStore:
         reranked = Reeranker(query,docs,k)
 
         return [
-            item["document"].page_content for item in reranked.ranked_chunks
+            item["point"].page_content for item in reranked.ranked_chunks
         ]
 
     def cleanup_expired(self):

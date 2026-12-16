@@ -1,6 +1,6 @@
 import { type FormEvent, useEffect, useState, useRef } from 'react'
 import { v4 as uuidv4 } from 'uuid'
-import { AlertCircle, X, ChevronDown, ChevronUp, FileText, ArrowRight, FaceSlightlySmilingIcon, HelpCircle } from 'lucide-react'
+import { AlertCircle, X, ChevronDown, ChevronUp, FileText, ArrowRight, HelpCircle } from 'lucide-react'
 import { Header } from './components/Header'
 import { DocumentUpload } from './components/DocumentUpload'
 import { ChatMessageItem } from './components/ChatMessageItem'
@@ -335,7 +335,6 @@ function App() {
         {!chat && (
           <div className="hero-panel">
             <div className="hero-badge">
-              <FaceSlightlySmilingIcon size={16} />
               <span>Next-Gen RAG Engine</span>
             </div>
             <h1 className="hero-title">

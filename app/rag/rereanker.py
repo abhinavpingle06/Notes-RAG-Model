@@ -11,10 +11,11 @@ class Reeranker:
 
     def __init__(self, query, retrieved_points, final_k):
         self.JINA_API_KEY = os.getenv("JINA_API_KEY")
-        self.rerank_chunks(query,retrieved_points,final_k,self.JINA_API_KEY)
+        self.ranked_chunks = self.rerank_chunks(query, retrieved_points, final_k)
 
     # ReRanker Function
-    def rerank_chunks(query: str,retrieved_points: list,final_k: int = 5, JINA_API_KEY: str = ""):
+    def rerank_chunks(self, query: str,retrieved_points: list,final_k: int = 5):
+        JINA_API_KEY = self.JINA_API_KEY
         if not JINA_API_KEY:
             raise ValueError("JINA_API_KEY is missing")
 

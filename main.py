@@ -2,6 +2,7 @@ from pathlib import Path
 from typing import List
 from fastapi import FastAPI, Query, Request, UploadFile, Form, File
 from pydantic import BaseModel
+from typing import Literal
 import json
 import traceback
 from langchain.agents import create_agent
@@ -49,6 +50,15 @@ class PDFrequest(BaseModel):
     enable_advance_text_detection: str
     files_data: FILES
 
+class Query_classifier(BaseModel):
+    category : Literal[
+        "defination",
+        "list",
+        "explain",
+        "difference",
+        "code"
+    ]
+
 class chatData(BaseModel):
     session_id:str
     question:str
@@ -68,7 +78,7 @@ async def lifespan(app: FastAPI):
     llm = ChatGroq(
         model_name="openai/gpt-oss-120b"
     )
-
+    app.state.llm = llm
     app.state.agent = create_agent(
     model= llm,
     system_prompt=AGENT_PROMPT,
@@ -238,10 +248,26 @@ async def api_chats(request: Request, data:chatData ):
     try:
         
         logger.info("Initializing vector similarity search for chat")
+        struct_llm = request.app.state.llm.with_structured_output(Query_classifier,method="function_calling")
+        classification_prompt = f"""Classify the user's message into exactly one category.
+    You must return the structured classification tool call; do not answer the user,
+    ask follow-up questions, or return plain text. For unclear or conversational
+    messages, choose the closest category based on the user's likely intent.
+
+    Categories:
+    - defination: asks what a term or concept means
+    - list: asks for multiple items, examples, or points
+    - explain: asks for an explanation or general information
+    - difference: asks to compare things or explain how they differ
+    - code: asks for code or programming help
+
+    User message to classify:
+    <message>{data.question}</message>"""
+        decide_category = struct_llm.invoke(classification_prompt)
         similarity_arr = request.app.state.store.search(
             session_id=data.session_id,
             query=data.question, 
-            agent=request.app.state.agent
+            category=decide_category.category
         )
         combined_text="\n\n".join(similarity_arr)
 

@@ -15,7 +15,7 @@ services:
       dockerfile: Dockerfile
     env_file:
       - .env
-    command: npm run express
+    command: npm run express:prod
     container_name: Notes_Rag_Backend
     ports:
       - "3000:3000"
@@ -28,7 +28,7 @@ services:
       dockerfile: Dockerfile
     env_file:
       - .env
-    command: npm run worker
+    command: npm run worker:prod
     container_name: Notes_Rag_Worker
     depends_on:
       - redis
